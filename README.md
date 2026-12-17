@@ -1,3 +1,4 @@
+<img width="1200" height="673" alt="_kONcTepxNXFmWNfcdIKgJ_hpjUquJiTL_-RGbpMC_J_360144_tTnletqgLS28KiVrfQs2bAKpUmBmSo_lvbMrHbx0zuD47lo2Juw71dQYivwErg7NqncftJKyX_EjwHEn4PdBBbkT5Vpgk5JT87QGboS0EQD3YC7lV0F5X3H9RHJISf36Kw8G" src="https://github.com/user-attachments/assets/c44a88c3-d998-4f5c-bf46-9ae5e1b3072f" />
 # AI-Powered Traffic Flow Prediction and Smart Signal Optimization
 
 An intelligent traffic management framework that combines Machine Learning, Deep Learning, and Graph Neural Networks to predict traffic conditions, identify congestion patterns, and optimize traffic signal timings. The proposed system aims to improve urban mobility through data-driven traffic analysis and adaptive signal control.
